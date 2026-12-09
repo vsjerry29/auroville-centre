@@ -141,7 +141,7 @@ export function ExploreAurovilleSection() {
             />
 
             {/* Legend clearly distinguishing Existing Infrastructure vs Proposed Concept */}
-            <div className="mt-3 flex flex-wrap items-center justify-between gap-4 text-[12px] text-[#55594C]">
+            <div className="hidden mt-3 flex flex-wrap items-center justify-between gap-4 text-[12px] text-[#55594C]">
               <div className="flex flex-wrap items-center gap-5">
                 <span className="inline-flex items-center gap-2">
                   <span className="h-2.5 w-2.5 rounded-full bg-[#1E2A1F]" />
